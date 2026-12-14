@@ -2,6 +2,7 @@ name: First Workflow
 on: workflow_dispatch
 jobs:
   first-job: 
+    name: my first workflow
     runs-on: ubuntu-latest
     steps:
       - name: Hello Github Action
