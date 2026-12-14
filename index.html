@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: grid;
+      place-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f4f6f8;
+    }
+
+    main {
+      text-align: center;
+      padding: 2rem;
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    button {
+      padding: 0.6rem 1rem;
+      border: 0;
+      border-radius: 4px;
+      background: #2563eb;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GitHub Actions Test</h1>
+    <p>This is a basic test page.</p>
+    <button id="testButton">Test button</button>
+  </main>
+
+  <script>
+    document.getElementById("testButton").addEventListener("click", () => {
+      alert("Test successful!");
+    });
+  </script>
+</body>
+</html>
